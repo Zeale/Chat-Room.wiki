@@ -1,5 +1,3 @@
-# Commands
-
 Commands are one of the main features of **Chat Room**. When using the app, they are the primary means of doing just about anything, apart from sending messages to others. Commands are, in fact, needed to connect to or start [[Servers]], meaning you can't even start chatting without them. A full documented list of commands can be found below.
 
 ### Basic Usage

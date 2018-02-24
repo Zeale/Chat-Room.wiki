@@ -25,6 +25,6 @@ Where `stealname` is the name of the command and `Jimmy` is the first argument.
 
 Here is a list of commands added to the application, presented by their usage. I'll try to keep these as updated as possible. For lucidity, the descriptions have been omitted. They can be found navigating (or clicking the link) to any of the following command's pages.
 
-1. **[/new]] (...)**
+1. **[[/new]] (...)**
    1. **[[client|new client]] (server-address) [port] (client-name)**
    1. **[[server|new server]] [port] (server-name)**
